@@ -1,5 +1,7 @@
 ### Evaluation
 
+<img src="http://i.imgur.com/JeRMEbm.png" width=300/>
+
 Our evaluation consisted of discount usability tests, followed by a short questionnaire. We tested five users on our prototype, 4 men and 1 woman, all college students, and all sighted. We took each user and sat them down with our prototype, giving them no prior knowledge other than the general idea of what it was supposed to do. We then had each user perform the following tasks:
 
 1. Reset the Settings
