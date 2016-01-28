@@ -3,7 +3,7 @@ by Christopher Cheape and Spencer Powell
 
 Our goal is to create an audio only GPS interface. This would be useful for people who are blind, as well as sighted people who don’t want to have to stare at their phone to get around and instead just use earbuds. 
 
-![](http://imgur.com/JeRMEbm)
+<img src="http://i.imgur.com/JeRMEbm.png" width=300/> 
 
 ### Evaluation
 
@@ -30,9 +30,9 @@ Any other comments on potential improvements?
 
 Here are the quantitative results of our testing, including average time per task, average number of actions per task, and average task success rate. We decided to record success rate after the fact as a few of our tests resulted in the user not completing the task at all, which is useful data:
 
-![](http://imgur.com/qtUHQ2a)
-![](http://imgur.com/ZoPJzOt)
-![](http://imgur.com/2PRxa3L)
+<img src="http://i.imgur.com/qtUHQ2a.png" width=500/> 
+<img src="http://i.imgur.com/ZoPJzOt.png" width=500/>
+<img src="http://i.imgur.com/2PRxa3L.png" width=500/>
 
 As for the questionnaire, those results are a little harder to present. Here are the general responses per question:
 
@@ -58,4 +58,3 @@ The results of our testing was very informative.  In short, it helped us realize
 ### Description of prototype design improvements 
 
 The implications of the results from our testing revealed the need for improvements.  There are four main improvements that we came up with which are directly related to the four main issues that we discovered from our test results.  The first improvement we want to make is to switch the swiping direction to be more consistent with other apps and thus more consistent with the cognitive mapping.  If we continued using the up and down swipes, we would change the menu structure so that a downward swipe correlates with moving to the next menu item.  We also considered simply changing the swipe motions to left and right, which would make more sense in the context of a mobile app.  The second improvement we want to make is to have the menu name read to the user, such as ‘Main Menu’.  This would give users more feedback and reduce both the gulf of execution and the gulf of evaluation.  Thirdly, we discussed changing the naming from ‘Add Location’ and ‘Add Friend’ to ‘Save Location’ and ‘Save Friend’.  This is something that seemed to confuse the users and we feel that ‘save’ better represents what the user is actually doing.  Finally, we would like to ask the user if they want directions to a location immediately after saving it.  We also would ask users if they want to save a location the first time they get directions to that location.
-
